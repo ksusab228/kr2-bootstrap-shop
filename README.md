@@ -6,8 +6,6 @@
 
 coffeeOK — учебный каталог кофейни на Bootstrap. Посетитель может открыть характеристики напитка, перейти к заявке и проверить заполнение полей.
 
-[Открыть сайт на GitHub Pages](https://ksusab228.github.io/kr2-bootstrap-shop/)
-
 ## Подключение Bootstrap
 
 Bootstrap 5.3.9 подключён локально, без CDN, из папки `vendor/bootstrap/`. На каждой странице сначала загружается `vendor/bootstrap/css/bootstrap.min.css`, следом `css/custom.css`. Файл `vendor/bootstrap/js/bootstrap.bundle.min.js` подключён с `defer` и обслуживает раскрытие навигации, модальное окно и аккордеон. Используется [официальная сборка Bootstrap](https://github.com/twbs/bootstrap/releases/tag/v5.3.9).
