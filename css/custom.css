@@ -1,0 +1,86 @@
+:root {
+  --coffee-ink: #321e17;
+  --coffee-roast: #482a20;
+  --coffee-brown: #804220;
+  --coffee-sand: #efdbc2;
+  --coffee-paper: #faf2e7;
+  --coffee-white: #fffaf3;
+  --coffee-line: #ddc6ac;
+  --coffee-heading: Georgia, "Times New Roman", serif;
+  --bs-body-bg: var(--coffee-paper);
+  --bs-body-color: var(--coffee-ink);
+  --bs-secondary-color: #694d3e;
+  --bs-border-color: var(--coffee-line);
+  --bs-link-color-rgb: 128, 66, 32;
+  --bs-link-hover-color-rgb: 72, 42, 32;
+}
+
+h1, h2, h3 { font-family: var(--coffee-heading); }
+.site-header, .site-footer { background: var(--coffee-white); }
+.coffee-brand {
+  color: var(--coffee-ink);
+  font: bold 1.8rem / 1 var(--coffee-heading);
+  letter-spacing: -.06em;
+}
+.coffee-brand span { color: var(--coffee-brown); }
+.navbar .nav-link { border-radius: .65rem; }
+.navbar .nav-link.active, .navbar .nav-link:hover { background: var(--coffee-sand); }
+.coffee-hero { background: var(--coffee-roast); color: var(--coffee-white); }
+.coffee-hero h1 { line-height: .98; letter-spacing: -.06em; }
+.coffee-hero em { color: #f1c394; font-weight: normal; }
+.coffee-hero .eyebrow { color: #f1c394; }
+.coffee-hero__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.18;
+  object-fit: cover;
+}
+.eyebrow {
+  color: var(--coffee-brown);
+  font-size: .875rem;
+  font-weight: 700;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+}
+.content-section { margin-top: clamp(2.5rem, 6vw, 5rem); }
+.coffee-note, .coffee-summary { background: var(--coffee-sand); }
+.menu-card, #order-form { --bs-card-bg: var(--coffee-white); }
+.menu-image { height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.coffee-badge { background: var(--coffee-sand); color: var(--coffee-ink); }
+.btn-primary {
+  --bs-btn-color: var(--coffee-white);
+  --bs-btn-bg: var(--coffee-roast);
+  --bs-btn-border-color: var(--coffee-roast);
+  --bs-btn-hover-color: var(--coffee-white);
+  --bs-btn-hover-bg: var(--coffee-brown);
+  --bs-btn-hover-border-color: var(--coffee-brown);
+  --bs-btn-active-bg: var(--coffee-brown);
+  --bs-btn-active-border-color: var(--coffee-brown);
+  --bs-btn-focus-shadow-rgb: 128, 66, 32;
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--coffee-roast);
+  --bs-btn-border-color: var(--coffee-brown);
+  --bs-btn-hover-color: var(--coffee-white);
+  --bs-btn-hover-bg: var(--coffee-roast);
+  --bs-btn-hover-border-color: var(--coffee-roast);
+  --bs-btn-active-bg: var(--coffee-roast);
+  --bs-btn-active-border-color: var(--coffee-roast);
+  --bs-btn-focus-shadow-rgb: 128, 66, 32;
+}
+.accordion {
+  --bs-accordion-bg: var(--coffee-white);
+  --bs-accordion-active-bg: var(--coffee-sand);
+  --bs-accordion-active-color: var(--coffee-ink);
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 .25rem rgb(128 66 32 / .2);
+}
+.form-control:focus, .form-select:focus, .form-check-input:focus {
+  border-color: var(--coffee-brown);
+  box-shadow: 0 0 0 .25rem rgb(128 66 32 / .2);
+}
+.form-check-input:checked { background-color: var(--coffee-roast); border-color: var(--coffee-roast); }
+@media (max-width: 575.98px) {
+  .coffee-hero__image { aspect-ratio: 1.55; }
+}
+
