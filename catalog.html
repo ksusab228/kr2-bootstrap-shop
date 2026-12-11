@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог учебного каталога кофе coffeeOK.">
+  <title>Каталог · coffeeOK</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
+</head>
+<body class="d-flex flex-column min-vh-100">
+<header class="site-header border-bottom">
+  <a class="visually-hidden-focusable d-inline-block" href="#content">Перейти к содержимому</a>
+  <nav class="navbar navbar-expand-md py-3" aria-label="Основное меню">
+    <div class="container">
+      <a class="navbar-brand coffee-brand" href="index.html">coffee<span>OK</span>.</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-nav" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть или закрыть меню"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="site-nav">
+        <ul class="navbar-nav ms-auto gap-md-2">
+          <li class="nav-item"><a class="nav-link px-md-3" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link px-md-3 active" aria-current="page" href="catalog.html">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link px-md-3" href="product.html">Напиток</a></li>
+          <li class="nav-item"><a class="nav-link px-md-3" href="order.html">Заявка</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="content" class="container flex-grow-1 py-4 py-lg-5">
+  <header class="mb-4">
+    <p class="eyebrow mb-2">Меню coffeeOK</p>
+    <h1 class="display-4">Каталог</h1>
+    <p class="lead text-body-secondary mb-0">Три напитка с разным характером.</p>
+  </header>
+  <section aria-labelledby="drinks-title">
+    <h2 id="drinks-title" class="visually-hidden">Все напитки</h2>
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card menu-card h-100">
+          <img class="card-img-top menu-image" src="images/espresso.webp" width="768" height="512" alt="Эспрессо" loading="lazy">
+          <div class="card-body d-flex flex-column p-4">
+            <div class="d-flex justify-content-between align-items-center gap-2 mb-3">
+              <span class="badge rounded-pill coffee-badge">Классика</span><span class="small text-body-secondary">30 мл</span>
+            </div>
+            <h3 class="card-title h4">Эспрессо</h3>
+            <p class="card-text text-body-secondary">Шоколад и фундук</p>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-auto pt-2">
+              <strong class="fs-5">150 ₽</strong>
+              <a class="btn btn-outline-primary" href="product.html?drink=espresso" aria-label="Подробнее: Эспрессо">Подробнее</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card menu-card h-100">
+          <img class="card-img-top menu-image" src="images/flat.webp" width="768" height="512" alt="Флэт уайт" loading="lazy">
+          <div class="card-body d-flex flex-column p-4">
+            <div class="d-flex justify-content-between align-items-center gap-2 mb-3">
+              <span class="badge rounded-pill coffee-badge">Хит меню</span><span class="small text-body-secondary">180 мл</span>
+            </div>
+            <h3 class="card-title h4">Флэт уайт</h3>
+            <p class="card-text text-body-secondary">Карамель и какао</p>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-auto pt-2">
+              <strong class="fs-5">250 ₽</strong>
+              <a class="btn btn-outline-primary" href="product.html?drink=flat" aria-label="Подробнее: Флэт уайт">Подробнее</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card menu-card h-100">
+          <img class="card-img-top menu-image" src="images/bumble.webp" width="768" height="512" alt="Бамбл" loading="lazy">
+          <div class="card-body d-flex flex-column p-4">
+            <div class="d-flex justify-content-between align-items-center gap-2 mb-3">
+              <span class="badge rounded-pill coffee-badge">Со льдом</span><span class="small text-body-secondary">300 мл</span>
+            </div>
+            <h3 class="card-title h4">Бамбл</h3>
+            <p class="card-text text-body-secondary">Апельсин и карамель</p>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-auto pt-2">
+              <strong class="fs-5">290 ₽</strong>
+              <a class="btn btn-outline-primary" href="product.html?drink=bumble" aria-label="Подробнее: Бамбл">Подробнее</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer mt-4 border-top">
+  <div class="container py-4 d-flex flex-wrap align-items-center justify-content-between gap-2">
+    <a class="coffee-brand text-decoration-none" href="index.html">coffee<span>OK</span>.</a>
+    <p class="mb-0 text-body-secondary">Учебный каталог кофейни</p>
+  </div>
+</footer>
+</body>
+</html>
+

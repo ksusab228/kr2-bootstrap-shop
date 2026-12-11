@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Заявка учебного каталога кофе coffeeOK.">
+  <title>Заявка · coffeeOK</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/shop.js" defer></script>
+</head>
+<body class="d-flex flex-column min-vh-100">
+<header class="site-header border-bottom">
+  <a class="visually-hidden-focusable d-inline-block" href="#content">Перейти к содержимому</a>
+  <nav class="navbar navbar-expand-md py-3" aria-label="Основное меню">
+    <div class="container">
+      <a class="navbar-brand coffee-brand" href="index.html">coffee<span>OK</span>.</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-nav" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть или закрыть меню"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="site-nav">
+        <ul class="navbar-nav ms-auto gap-md-2">
+          <li class="nav-item"><a class="nav-link px-md-3" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link px-md-3" href="catalog.html">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link px-md-3" href="product.html">Напиток</a></li>
+          <li class="nav-item"><a class="nav-link px-md-3 active" aria-current="page" href="order.html">Заявка</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="content" class="container flex-grow-1 py-4 py-lg-5">
+  <header class="mb-4">
+    <p class="eyebrow mb-2">Самовывоз</p>
+    <h1 class="display-4">Заявка на кофе</h1>
+    <p class="text-body-secondary mb-0">Поля со звёздочкой обязательны.</p>
+  </header>
+  <div class="row g-4">
+    <div class="col-12 col-lg-8">
+      <div class="alert alert-warning">Учебная форма. Используйте вымышленные контакты.</div>
+      <div id="order-status" role="status" aria-live="polite"></div>
+      <form class="card p-3 p-md-4" id="order-form" method="dialog">
+        <div class="row g-3">
+          <div class="col-12 col-md-6"><label class="form-label" for="client-name">Имя *</label><input class="form-control" id="client-name" name="name" autocomplete="given-name" required></div>
+          <div class="col-12 col-md-6"><label class="form-label" for="client-email">Электронная почта *</label><input class="form-control" type="email" id="client-email" name="email" autocomplete="email" required></div>
+          <div class="col-12 col-md-6">
+            <label class="form-label" for="client-phone">Телефон *</label>
+            <div class="input-group">
+              <span class="input-group-text" id="phone-prefix">+7</span>
+              <input class="form-control" type="tel" id="client-phone" name="phone" autocomplete="tel-national" inputmode="numeric" pattern="[0-9]{10}" placeholder="9001234567" aria-describedby="phone-prefix phone-help" required>
+            </div>
+            <div class="form-text" id="phone-help">Введите 10 цифр после +7.</div>
+          </div>
+          <div class="col-12 col-md-6">
+            <label class="form-label" for="order-drink">Напиток *</label>
+            <select class="form-select" id="order-drink" name="drink" required>
+              <option value="">Выберите напиток</option>
+              <option value="espresso" data-price="150" data-volume="30">Эспрессо</option>
+              <option value="flat" data-price="250" data-volume="180">Флэт уайт</option>
+              <option value="bumble" data-price="290" data-volume="300">Бамбл</option>
+            </select>
+          </div>
+          <div class="col-12"><label class="form-label" for="order-note">Комментарий</label><textarea class="form-control" id="order-note" name="comment" rows="3" placeholder="Например, без сахара"></textarea></div>
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="order-consent" name="consent" required>
+              <label class="form-check-label" for="order-consent">Согласие на обработку данных *</label>
+            </div>
+          </div>
+          <div class="col-12"><button class="btn btn-primary" type="submit">Отправить заявку</button></div>
+        </div>
+      </form>
+    </div>
+    <aside class="col-12 col-lg-4">
+      <div class="card coffee-summary p-4">
+        <h2 class="h5 mb-3">Ваш заказ</h2>
+        <p id="order-summary" class="mb-1" aria-live="polite">Напиток ещё не выбран</p>
+        <p class="fw-semibold fs-5 mb-0" id="order-total"></p>
+      </div>
+    </aside>
+  </div>
+</main>
+<footer class="site-footer mt-4 border-top">
+  <div class="container py-4 d-flex flex-wrap align-items-center justify-content-between gap-2">
+    <a class="coffee-brand text-decoration-none" href="index.html">coffee<span>OK</span>.</a>
+    <p class="mb-0 text-body-secondary">Учебный каталог кофейни</p>
+  </div>
+</footer>
+</body>
+</html>
+

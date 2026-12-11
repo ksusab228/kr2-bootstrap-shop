@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Главная учебного каталога кофе coffeeOK.">
+  <title>Главная · coffeeOK</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
+</head>
+<body class="d-flex flex-column min-vh-100">
+<header class="site-header border-bottom">
+  <a class="visually-hidden-focusable d-inline-block" href="#content">Перейти к содержимому</a>
+  <nav class="navbar navbar-expand-md py-3" aria-label="Основное меню">
+    <div class="container">
+      <a class="navbar-brand coffee-brand" href="index.html">coffee<span>OK</span>.</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-nav" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть или закрыть меню"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="site-nav">
+        <ul class="navbar-nav ms-auto gap-md-2">
+          <li class="nav-item"><a class="nav-link px-md-3 active" aria-current="page" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link px-md-3" href="catalog.html">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link px-md-3" href="product.html">Напиток</a></li>
+          <li class="nav-item"><a class="nav-link px-md-3" href="order.html">Заявка</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="content" class="container flex-grow-1 py-4 py-lg-5">
+  <section class="coffee-hero rounded-4 overflow-hidden">
+    <div class="row g-0 align-items-center">
+      <div class="col-12 col-lg-6">
+        <div class="p-4 p-md-5">
+          <p class="eyebrow mb-3">Кофейня coffeeOK</p>
+          <h1 class="display-2 mb-3">Кофе к месту.<br><em>И к настроению.</em></h1>
+          <p class="lead mb-4">Крепкий эспрессо, бархатный флэт уайт или холодный бамбл с апельсином.</p>
+          <a class="btn btn-light btn-lg" href="catalog.html">Открыть меню</a>
+        </div>
+      </div>
+      <div class="col-12 col-lg-6">
+        <img class="coffee-hero__image" src="images/hero.webp" alt="Чашка кофе с рисунком из молочной пены" width="768" height="512" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <section class="content-section" aria-labelledby="advantages">
+    <h2 class="mb-4" id="advantages">Что в чашке</h2>
+    <div class="row g-4">
+      <div class="col-12 col-md-4"><div class="coffee-note h-100 p-4 rounded-4"><h3 class="h5">Свежий помол</h3><p class="mb-0">Мелем зёрна перед приготовлением, чтобы сохранить аромат.</p></div></div>
+      <div class="col-12 col-md-4"><div class="coffee-note h-100 p-4 rounded-4"><h3 class="h5">Три вкуса</h3><p class="mb-0">От плотного эспрессо до холодного кофе с апельсином.</p></div></div>
+      <div class="col-12 col-md-4"><div class="coffee-note h-100 p-4 rounded-4"><h3 class="h5">Ясный состав</h3><p class="mb-0">Объём, ингредиенты и цена указаны у каждого напитка.</p></div></div>
+    </div>
+  </section>
+  <section class="content-section" aria-labelledby="popular">
+    <h2 class="mb-4" id="popular">Чаще всего выбирают</h2>
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card menu-card h-100">
+          <img class="card-img-top menu-image" src="images/flat.webp" width="768" height="512" alt="Флэт уайт" loading="lazy">
+          <div class="card-body d-flex flex-column p-4">
+            <div class="d-flex justify-content-between align-items-center gap-2 mb-3">
+              <span class="badge rounded-pill coffee-badge">Хит меню</span><span class="small text-body-secondary">180 мл</span>
+            </div>
+            <h3 class="card-title h4">Флэт уайт</h3>
+            <p class="card-text text-body-secondary">Карамель и какао</p>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-auto pt-2">
+              <strong class="fs-5">250 ₽</strong>
+              <a class="btn btn-outline-primary" href="product.html?drink=flat" aria-label="Подробнее: Флэт уайт">Подробнее</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card menu-card h-100">
+          <img class="card-img-top menu-image" src="images/bumble.webp" width="768" height="512" alt="Бамбл" loading="lazy">
+          <div class="card-body d-flex flex-column p-4">
+            <div class="d-flex justify-content-between align-items-center gap-2 mb-3">
+              <span class="badge rounded-pill coffee-badge">Со льдом</span><span class="small text-body-secondary">300 мл</span>
+            </div>
+            <h3 class="card-title h4">Бамбл</h3>
+            <p class="card-text text-body-secondary">Апельсин и карамель</p>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-auto pt-2">
+              <strong class="fs-5">290 ₽</strong>
+              <a class="btn btn-outline-primary" href="product.html?drink=bumble" aria-label="Подробнее: Бамбл">Подробнее</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="content-section row g-4" aria-labelledby="faq-title">
+    <div class="col-12 col-lg-4"><h2 id="faq-title">О заказе</h2></div>
+    <div class="col-12 col-lg-8">
+      <div class="accordion" id="orderFAQ">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-pickup" aria-expanded="false" aria-controls="faq-pickup">Где забрать напиток?</button>
+          </h3>
+          <div id="faq-pickup" class="accordion-collapse collapse" data-bs-parent="#orderFAQ">
+            <div class="accordion-body">В учебном сценарии напиток забирают у стойки coffeeOK.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-change" aria-expanded="false" aria-controls="faq-change">Можно ли изменить состав?</button>
+          </h3>
+          <div id="faq-change" class="accordion-collapse collapse" data-bs-parent="#orderFAQ">
+            <div class="accordion-body">Пожелания к напитку можно написать в комментарии к заявке.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer mt-4 border-top">
+  <div class="container py-4 d-flex flex-wrap align-items-center justify-content-between gap-2">
+    <a class="coffee-brand text-decoration-none" href="index.html">coffee<span>OK</span>.</a>
+    <p class="mb-0 text-body-secondary">Учебный каталог кофейни</p>
+  </div>
+</footer>
+</body>
+</html>
+

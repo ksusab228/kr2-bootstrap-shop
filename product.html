@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Напиток учебного каталога кофе coffeeOK.">
+  <title>Напиток · coffeeOK</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/shop.js" defer></script>
+</head>
+<body class="d-flex flex-column min-vh-100">
+<header class="site-header border-bottom">
+  <a class="visually-hidden-focusable d-inline-block" href="#content">Перейти к содержимому</a>
+  <nav class="navbar navbar-expand-md py-3" aria-label="Основное меню">
+    <div class="container">
+      <a class="navbar-brand coffee-brand" href="index.html">coffee<span>OK</span>.</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-nav" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть или закрыть меню"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="site-nav">
+        <ul class="navbar-nav ms-auto gap-md-2">
+          <li class="nav-item"><a class="nav-link px-md-3" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link px-md-3" href="catalog.html">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link px-md-3 active" aria-current="page" href="product.html">Напиток</a></li>
+          <li class="nav-item"><a class="nav-link px-md-3" href="order.html">Заявка</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="content" class="container flex-grow-1 py-4 py-lg-5">
+  <nav aria-label="Путь к странице">
+    <ol class="breadcrumb"><li class="breadcrumb-item"><a href="catalog.html">Каталог</a></li><li class="breadcrumb-item active" aria-current="page">Напиток</li></ol>
+  </nav>
+  <article class="row g-4 g-lg-5 align-items-start" data-product="espresso">
+    <div class="col-12 col-lg-6"><img class="img-fluid rounded-4 w-100" src="images/espresso.webp" width="768" height="512" alt="Эспрессо"></div>
+    <div class="col-12 col-lg-6">
+      <span class="badge rounded-pill coffee-badge mb-3">Классика</span>
+      <h1 class="display-4" data-product-name>Эспрессо</h1>
+      <p class="lead text-body-secondary">Двойной эспрессо средней обжарки.</p>
+      <p class="fs-3 fw-bold">150 ₽</p>
+      <div class="table-responsive">
+        <table class="table table-striped align-middle">
+          <caption class="caption-top">Характеристики напитка</caption>
+          <thead><tr><th scope="col">Параметр</th><th scope="col">Значение</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Объём</th><td>30 мл</td></tr>
+            <tr><th scope="row">Состав</th><td>Кофе</td></tr>
+            <tr><th scope="row">Вкусовые ноты</th><td>Шоколад и фундук</td></tr>
+            <tr><th scope="row">Подача</th><td>Горячий</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="d-flex flex-wrap gap-2 mt-3">
+        <a class="btn btn-primary" href="order.html?drink=espresso">Оставить заявку</a>
+        <button class="btn btn-outline-primary" type="button" data-bs-toggle="modal" data-bs-target="#pickup-modal">Как забрать</button>
+      </div>
+    </div>
+  </article>
+  <article class="row g-4 g-lg-5 align-items-start" data-product="flat" hidden>
+    <div class="col-12 col-lg-6"><img class="img-fluid rounded-4 w-100" src="images/flat.webp" width="768" height="512" alt="Флэт уайт"></div>
+    <div class="col-12 col-lg-6">
+      <span class="badge rounded-pill coffee-badge mb-3">Хит меню</span>
+      <h1 class="display-4" data-product-name>Флэт уайт</h1>
+      <p class="lead text-body-secondary">Двойной эспрессо под тонким слоем бархатной молочной пены.</p>
+      <p class="fs-3 fw-bold">250 ₽</p>
+      <div class="table-responsive">
+        <table class="table table-striped align-middle">
+          <caption class="caption-top">Характеристики напитка</caption>
+          <thead><tr><th scope="col">Параметр</th><th scope="col">Значение</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Объём</th><td>180 мл</td></tr>
+            <tr><th scope="row">Состав</th><td>Кофе и молоко</td></tr>
+            <tr><th scope="row">Вкусовые ноты</th><td>Карамель и какао</td></tr>
+            <tr><th scope="row">Подача</th><td>Горячий</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="d-flex flex-wrap gap-2 mt-3">
+        <a class="btn btn-primary" href="order.html?drink=flat">Оставить заявку</a>
+        <button class="btn btn-outline-primary" type="button" data-bs-toggle="modal" data-bs-target="#pickup-modal">Как забрать</button>
+      </div>
+    </div>
+  </article>
+  <article class="row g-4 g-lg-5 align-items-start" data-product="bumble" hidden>
+    <div class="col-12 col-lg-6"><img class="img-fluid rounded-4 w-100" src="images/bumble.webp" width="768" height="512" alt="Бамбл"></div>
+    <div class="col-12 col-lg-6">
+      <span class="badge rounded-pill coffee-badge mb-3">Со льдом</span>
+      <h1 class="display-4" data-product-name>Бамбл</h1>
+      <p class="lead text-body-secondary">Апельсиновый сок со льдом и слоем эспрессо.</p>
+      <p class="fs-3 fw-bold">290 ₽</p>
+      <div class="table-responsive">
+        <table class="table table-striped align-middle">
+          <caption class="caption-top">Характеристики напитка</caption>
+          <thead><tr><th scope="col">Параметр</th><th scope="col">Значение</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Объём</th><td>300 мл</td></tr>
+            <tr><th scope="row">Состав</th><td>Кофе, апельсиновый сок и лёд</td></tr>
+            <tr><th scope="row">Вкусовые ноты</th><td>Апельсин и карамель</td></tr>
+            <tr><th scope="row">Подача</th><td>Холодный</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="d-flex flex-wrap gap-2 mt-3">
+        <a class="btn btn-primary" href="order.html?drink=bumble">Оставить заявку</a>
+        <button class="btn btn-outline-primary" type="button" data-bs-toggle="modal" data-bs-target="#pickup-modal">Как забрать</button>
+      </div>
+    </div>
+  </article>
+  <div class="modal fade" id="pickup-modal" tabindex="-1" aria-labelledby="pickup-title" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header"><h2 class="modal-title fs-5" id="pickup-title">Самовывоз</h2><button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Закрыть окно"></button></div>
+        <div class="modal-body"><p class="mb-0">В учебном сценарии напиток забирают у стойки coffeeOK. Оформление заявки можно попробовать на странице «Заявка».</p></div>
+        <div class="modal-footer"><button class="btn btn-primary" type="button" data-bs-dismiss="modal">Закрыть</button></div>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="site-footer mt-4 border-top">
+  <div class="container py-4 d-flex flex-wrap align-items-center justify-content-between gap-2">
+    <a class="coffee-brand text-decoration-none" href="index.html">coffee<span>OK</span>.</a>
+    <p class="mb-0 text-body-secondary">Учебный каталог кофейни</p>
+  </div>
+</footer>
+</body>
+</html>
+
